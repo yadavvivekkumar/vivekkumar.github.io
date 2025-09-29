@@ -1,0 +1,63 @@
+/* Reset and body */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Arial', sans-serif;
+    background-color: #f4f4f9;
+    text-align: center;
+    color: #333;
+}
+
+/* Header */
+header {
+    background-color: #007bff;
+    color: white;
+    padding: 2rem 1rem;
+}
+
+header h1 {
+    margin: 0.5rem 0;
+}
+
+header p {
+    margin: 0;
+    font-size: 1.1rem;
+}
+
+/* Main sections */
+main {
+    margin: 2rem auto;
+    max-width: 800px;
+}
+
+section {
+    background-color: white;
+    padding: 1.5rem;
+    margin: 1rem 0;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+/* Buttons */
+button {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 0.8rem 1.5rem;
+    font-size: 1rem;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+/* Footer */
+footer {
+    margin-top: 2rem;
+    padding: 1rem;
+    color: gray;
+    font-size: 0.9rem;
+}
